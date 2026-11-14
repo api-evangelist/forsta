@@ -147,6 +147,8 @@ apis:
   humanURL: https://docs.developer.focusvision.com/docs/decipher/api
   baseURL: https://{server}/api/v1
   tags:
+  - API Spec
+  tags_raw:
   - APISpec
   properties:
   - type: OpenAPI
@@ -5148,6 +5150,10 @@ common:
   url: security/forsta-vulnerability-disclosure.yml
 - type: Security
   url: https://www.pressganey.com/responsible-disclosure-policy/
+- type: UsageTerms
+  url: terms/forsta-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/forsta-privacy-policy.yml
 maintainers:
 - FN: Kin Lane
   email: kin@apievangelist.com
