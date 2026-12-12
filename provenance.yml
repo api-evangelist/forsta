@@ -65,6 +65,9 @@ artifacts:
   heartbeat/2026-11-27.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-04.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -74,7 +77,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-28T064118.yml:
+  kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -125,21 +128,6 @@ artifacts:
   kin/score-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-10-30T164151.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-10-31T095417.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T171331.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T200237.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-02T082323.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -150,6 +138,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/forsta-lifecycle.yml:
@@ -584,9 +575,192 @@ artifacts:
   openapi/forsta-watermarked-videos-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/forsta-abandon-section-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-api-keys-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-apispec-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-app-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-archival-reports-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-archives-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-augeo-callback-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-auth-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-autoclose-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-available-project-parameters-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-available-sections-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-bounced-emails-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-campaign-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-campaign-email-invites-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-campaign-exports-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-campaign-lists-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-campaign-sends-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-campaign-status-lists-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-campaigns-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-categories-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-category-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-cati-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-check-in-section-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-check-out-section-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-community-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-companies-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-company-element-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-company-elements-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-crosstabs-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-crosstabs-configuration-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-crosstabs-execution-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-crosstabs-nets-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-crosstabs-rim-weighting-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-crosstabs-table-settings-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-crosstabs-validation-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-dashboards-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-data-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-data-feed-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-data-sources-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-datapoint-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-datasources-data-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/forsta-decipher-rest-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/forsta-discrete-choice-model-api-calls-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-dq-specific-api-calls-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-email-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-email-distribution-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-estimates-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-global-search-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-lm-application-data-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-lm-application-translations-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-logic-events-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-logic-nodes-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-maxdiff-api-calls-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-media-testimonial-api-calls-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-miscellaneous-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-modifying-data-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-notes-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-oauth2-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-other-survey-languages-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-panel-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-panel-data-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-panel-datapoints-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/forsta-panel-management-community-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
@@ -599,6 +773,54 @@ artifacts:
   overlays/forsta-panel-management-webhooks-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/forsta-panelist-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-panelists-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-panels-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-participant-source-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-participant-sources-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-points-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-primary-survey-language-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-project-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-project-parameters-configuration-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-projects-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-quickpoll-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-redemption-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-reminder-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-response-summary-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-reward-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-sample-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/forsta-sample-marketplace-partner-contract-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
@@ -608,6 +830,135 @@ artifacts:
   overlays/forsta-sample-marketplace-qualification-list-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/forsta-samples-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-saved-crosstabs-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-saved-project-parameters-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-section-editor-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-session-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-sftp-distribution-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-share-link-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-shared-campaign-lists-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-simulated-data-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-slack-distribution-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-supression-lists-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-survey-activity-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-survey-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-survey-element-report-settings-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-survey-elements-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-survey-evaluate-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-survey-files-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-survey-invitation-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-survey-panels-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-survey-quotas-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-survey-state-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-survey-subscribers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-survey-tasks-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-survey-terms-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-survey-users-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-survey-warnings-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-surveys-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-sync-section-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-system-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-system-information-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-token-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-translation-deltas-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-translation-reservations-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-translation-resources-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-translations-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-umerge-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-unused-survey-languages-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-usage-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-users-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-validate-section-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-videos-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-warnings-summary-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/forsta-watermarked-videos-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/forsta-packages.yml:
     method: searched
     evidence: declared in the artifact
